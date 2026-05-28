@@ -1,0 +1,23 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+apscheduler>=3.10.4
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+
+# Scrapers
+praw>=7.7.1           # Reddit
+arxiv>=2.1.0          # arXiv
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+lxml>=5.1.0
+
+# LLM
+# Ollama is a local server — no Python package needed, just HTTP
+# Optional: for future OpenAI-compatible fallback
+# openai>=1.14.0
+
+# Vector DB (optional but recommended for novelty scoring)
+chromadb>=0.4.24
+
+# Utilities
+httpx>=0.27.0
